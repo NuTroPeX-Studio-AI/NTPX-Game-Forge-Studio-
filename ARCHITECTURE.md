@@ -126,6 +126,19 @@ The revised M06→M09 completion threshold intentionally defers until a concrete
 - broader persistent semantic caches;
 - Blueprint binary `.uasset` parsing/mutation, which belongs behind the Unreal bridge.
 
+## Phase 07 Agent Zero partial foundation
+
+The `agent-zero` crate currently provides a synchronous, in-process worker for host-registered
+tools. Its validated contract binds the adapter ID to a running Orchestrator task, assigned
+principal, exact predeclared `Tool`/`Execute` request, and fixed byte budgets. The worker asks the
+Orchestrator to authorize that request through `GovernanceRuntime` before invoking adapter code.
+It returns hash-based correlation evidence referencing the Governor's durable authorization
+record.
+
+Cancellation is cooperative and resource budgets are adapter hints plus post-return checks, not a
+sandbox. This increment does not spawn processes, isolate workers, persist execution results, or
+provide hard CPU, memory, or wall-clock limits; Phase 07 remains incomplete.
+
 ## NTPX Fortress boundary
 
 - Fortress bootstrap monitoring is a required CI gate for repository changes.

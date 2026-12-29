@@ -5,8 +5,11 @@ NTPX GameForge Ω∞ is an autonomous AI-native game development platform that p
 ## Current status
 
 - Phase 01 — Repository Foundation: **VERIFIED**
-- Phase 02 — GameSpec: next
-- Current foundation build: `B000002`
+- Phase 02 — GameSpec: **VERIFIED**
+- Phases 03–06 — Autonomy Governor, Model Router, Agent Orchestrator, Code Intelligence: **VERIFIED**
+- Phase 07 — Agent Zero Execution: **NEXT**
+- Latest verified build: `B000028` (`M06`)
+- Signal Born: First Thought has a local browser prototype for its first interaction loop; the production Unreal vertical slice is not implemented.
 
 ## Foundation stack
 
