@@ -86,6 +86,15 @@ The following always require explicit human authorization:
 - Do not commit production secrets, private signing keys, protected credentials, `.env` files, or crown-jewel higher-classification material to satisfy tests.
 - Fortress complements but does not replace the Autonomy Governor: Fortress protects/gates repository content while the Governor controls runtime capability authorization and reversible mutation.
 
+## Phase 07 Agent Zero partial foundation
+
+- The initial `agent-zero` worker only resolves host-registered in-process adapters and invokes one after the running Orchestrator task submits its exact predeclared `Tool`/`Execute` request to the Autonomy Governor.
+- Contract validation rejects principal/scope drift, undeclared requests, invalid tool IDs, and input/output limits above fixed ceilings.
+- Cancellation is cooperative. Input is checked before authorization; output is checked after the adapter returns, so this is not a hard memory, CPU, or wall-clock limit.
+- Execution evidence is returned to the caller and references the Governor audit entry; it is not a durable execution journal.
+- This crate does not spawn or isolate operating-system processes, invoke models, access the network, or create a parallel permission/audit system. Tool adapters are trusted host code, not sandboxed code.
+- Phase 07 remains incomplete; these guarantees must not be interpreted as process isolation or full execution governance.
+
 ## Authority boundaries
 
 - GameSpec validity is not permission.

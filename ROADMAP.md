@@ -92,3 +92,15 @@ The following remain deferred and are **not** represented as completed Phase 06 
 ## Current target
 
 Phase 07: Agent Zero Execution — introduce isolated execution workers, explicit process/tool contracts, lifecycle/cancellation/resource limits, evidence capture, and governed tool/process execution without bypassing the verified Autonomy Governor, Agent Orchestrator, Code Intelligence, or Fortress boundaries.
+
+## Initial Phase 07 foundation — not complete
+
+The `agent-zero` crate adds a bounded synchronous in-process tool worker. It validates a tool
+contract against a running Orchestrator task and its exact predeclared `Tool`/`Execute` request,
+then executes a host-registered adapter only after Governor authorization. It returns payload
+hashes and an authorization-audit reference, with cooperative cancellation and fixed input/output
+byte ceilings.
+
+This is not worker isolation or operating-system process execution. It does not provide hard
+memory/CPU/time limits, durable execution journaling, or external tool/process execution. Phase 07
+remains **NEXT** until its full acceptance criteria are implemented and verified.

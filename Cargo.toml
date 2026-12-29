@@ -6,6 +6,7 @@ members = [
   "crates/autonomy-governor",
   "crates/model-router",
   "crates/agent-orchestrator",
+  "crates/agent-zero",
   "crates/code-intelligence",
   "crates/code-intelligence-diagnostics",
   "crates/code-intelligence-search",

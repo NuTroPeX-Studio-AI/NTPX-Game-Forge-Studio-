@@ -1,0 +1,20 @@
+[
+  { "number": 1, "title": "Repository Foundation", "status": "verified" },
+  { "number": 2, "title": "GameSpec", "status": "verified" },
+  { "number": 3, "title": "Autonomy Governor", "status": "verified" },
+  { "number": 4, "title": "Model Router", "status": "verified" },
+  { "number": 5, "title": "Agent Orchestrator", "status": "verified" },
+  { "number": 6, "title": "Code Intelligence", "status": "verified" },
+  { "number": 7, "title": "Agent Zero Execution", "status": "next" },
+  { "number": 8, "title": "Unreal Engine Bridge", "status": "planned" },
+  { "number": 9, "title": "Build / Test / Repair", "status": "planned" },
+  { "number": 10, "title": "Hermes Memory + Skills", "status": "planned" },
+  { "number": 11, "title": "OpenClaw Remote Gateway", "status": "planned" },
+  { "number": 12, "title": "AGI Project World Model", "status": "planned" },
+  { "number": 13, "title": "ASI-Like Evaluation Council", "status": "planned" },
+  { "number": 14, "title": "Asset Production Agents", "status": "planned" },
+  { "number": 15, "title": "Narrative / Audio / NPC Agents", "status": "planned" },
+  { "number": 16, "title": "Controlled Self-Improvement", "status": "planned" },
+  { "number": 17, "title": "Signal Born Vertical Slice", "status": "planned" },
+  { "number": 18, "title": "Release Pipeline", "status": "planned" }
+]
